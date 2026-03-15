@@ -1,6 +1,4 @@
-# OPERATION FIRE - COMPLETE SURGICAL LOG CLEANER v3.0
-# Removes SPECIFIC events containing our indicators
-# Creates NO 1102 events - logs appear untouched
+
 
 #region CONFIGURATION
 param(
